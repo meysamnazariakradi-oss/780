@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>پروپوزال جامع اکران محیطی و دیجیتال راه‌آهن تهران و مشهد | هفت هشتاد (*780#)</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            vazir: ['Vazirmatn', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              DEFAULT: '#0052A5',
+              dark: '#003E80',
+              deep: '#002D72',
+              light: '#EEF5FC',
+              border: '#CFE0F5',
+            },
+            gold: {
+              DEFAULT: '#D97706',
+              light: '#FEF3C7',
+              soft: '#FFFBEB',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .brand-gradient {
+      background: linear-gradient(135deg, #002d72 0%, #003e80 42%, #0052a5 100%);
+    }
+
+    .proposal-container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media print {
+      @page { size: A4 portrait; margin: 8mm; }
+
+      html, body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .no-print { display: none !important; }
+
+      .proposal-container {
+        max-width: 100% !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+      }
+
+      .section-block { display: block !important; }
+      .avoid-break { break-inside: avoid; page-break-inside: avoid; }
+      .print-break-before { page-break-before: always; break-before: page; }
+      table { font-size: 10.5px !important; }
+      th, td { padding: 6px 7px !important; }
+    }
+  </style>
+</head>
+<body class="py-5 px-3 sm:py-9 sm:px-6">
+
+  <!-- نوار ابزار بالای صفحه -->
+  <div class="no-print proposal-container mb-4 flex flex-wrap items-center justify-between gap-3 px-1">
+    <div class="flex items-center gap-2.5 text-xs sm:text-sm text-slate-600">
+      <span class="inline-block w-2.5 h-2.5 rounded-full bg-brand animate-pulse"></span>
+      <span>نسخه یکپارچه ارائه به برند <strong class="text-brand-dark">هفت هشتاد (*780#)</strong> — آماده چاپ (A4)</span>
+    </div>
+    <div class="flex flex-wrap items-center gap-2">
+      <label
+        for="local-images-input"
+        class="inline-flex items-center gap-2 rounded-xl bg-white hover:bg-brand-light text-brand-dark border border-brand-border font-semibold text-xs sm:text-sm px-4 py-2.5 shadow-sm transition cursor-pointer"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+        </svg>
+        <span>بارگذاری عکس‌های پوشه</span>
+      </label>
+      <input id="local-images-input" type="file" accept="image/*" multiple class="hidden" />
+
+      <button
+        type="button"
+        onclick="window.print()"
+        class="inline-flex items-center gap-2 rounded-xl bg-brand hover:bg-brand-dark text-white font-semibold text-xs sm:text-sm px-5 py-2.5 shadow-md shadow-brand/25 transition-all duration-200 cursor-pointer active:scale-95"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
+        </svg>
+        <span>چاپ / ذخیره PDF</span>
+      </button>
+    </div>
+  </div>
+
+  <main class="proposal-container bg-white rounded-3xl shadow-xl shadow-slate-200/80 border border-slate-200/80 overflow-hidden">
+
+    <!-- هدر گرادیانت سازمانی -->
+    <header class="brand-gradient text-white relative overflow-hidden px-6 py-8 sm:px-10 sm:py-11">
+      <div class="absolute -left-20 -top-20 w-72 h-72 rounded-full bg-white/5 pointer-events-none"></div>
+      <div class="absolute right-12 -bottom-28 w-80 h-80 rounded-full bg-white/5 pointer-events-none"></div>
+
+      <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="space-y-3">
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 px-3.5 py-1 text-xs sm:text-sm font-medium text-blue-50">
+            <span class="w-2 h-2 rounded-full bg-amber-300"></span>
+            پیشنهاد اختصاصی اکران تبلیغاتی در شبکه راه‌آهن کشور
+          </div>
+          <h1 class="text-2xl sm:text-3xl lg:text-[2.1rem] font-extrabold tracking-tight leading-snug">
+            پروپوزال جامع اکران محیطی و دیجیتال راه‌آهن تهران و مشهد
+          </h1>
+          <p class="text-blue-100 text-sm sm:text-base font-normal">
+            ویژه برند <strong class="text-white font-bold">هفت هشتاد (*780#)</strong> — شامل ۲۲ سازه محیطی و ۵ سازه دیجیتال
+          </p>
+        </div>
+
+        <div class="self-start md:self-center shrink-0">
+          <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/30 px-7 py-4 text-center shadow-lg">
+            <div dir="ltr" class="text-3xl sm:text-4xl font-black tracking-wide text-white leading-none tabular-nums">
+              *780#
+            </div>
+            <div class="mt-1.5 text-lg sm:text-xl font-extrabold text-blue-50 tracking-normal">
+              هف‌هشتاد
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- نوار تب ناوبری -->
+    <nav class="no-print sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 px-4 sm:px-8 py-3">
+      <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="بخش‌های پروپوزال">
+        <button type="button" data-tab="all" class="tab-btn inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs sm:text-sm font-bold transition-all cursor-pointer bg-brand text-white shadow-sm">
+          <span>همه بخش‌ها (نمای کامل)</span>
+        </button>
+        <button type="button" data-tab="static" class="tab-btn inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-slate-100 text-slate-700 hover:bg-brand-light hover:text-brand">
+          <span>سازه‌های محیطی تهران و مشهد</span>
+          <span class="rounded-full bg-white/80 text-slate-600 px-2 py-0.5 text-[11px] font-bold">۲۲</span>
+        </button>
+        <button type="button" data-tab="digital" class="tab-btn inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-slate-100 text-slate-700 hover:bg-brand-light hover:text-brand">
+          <span>سازه‌های دیجیتال تهران (TCL و RGB)</span>
+          <span class="rounded-full bg-white/80 text-slate-600 px-2 py-0.5 text-[11px] font-bold">۵</span>
+        </button>
+        <button type="button" data-tab="gallery" class="tab-btn inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-slate-100 text-slate-700 hover:bg-brand-light hover:text-brand">
+          <span>گالری تصاویر واقعی سازه‌ها</span>
+          <span class="rounded-full bg-white/80 text-slate-600 px-2 py-0.5 text-[11px] font-bold">۱۶</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="p-5 sm:p-8 lg:p-10 space-y-10">
+
+      <!-- KPI -->
+      <section class="avoid-break grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-2xl bg-brand-light/80 border border-brand-border p-4 sm:p-5">
+          <div class="text-xs font-bold text-brand mb-2">تعداد کل سازه‌ها</div>
+          <div class="text-xl sm:text-2xl font-black text-slate-900 tabular-nums">۲۷ سازه</div>
+          <div class="text-xs text-slate-600 mt-1">۲۲ محیطی + ۵ دیجیتال</div>
+        </div>
+        <div class="rounded-2xl bg-brand-light/80 border border-brand-border p-4 sm:p-5">
+          <div class="text-xs font-bold text-brand mb-2">مجموع متراژ محیطی</div>
+          <div class="text-xl sm:text-2xl font-black text-slate-900 tabular-nums">۲۱۸.۰۸</div>
+          <div class="text-xs text-slate-600 mt-1">مترمربع (تهران و مشهد)</div>
+        </div>
+        <div class="rounded-2xl bg-brand-light/80 border border-brand-border p-4 sm:p-5">
+          <div class="text-xs font-bold text-brand mb-2">مجموع متراژ دیجیتال</div>
+          <div class="text-xl sm:text-2xl font-black text-slate-900 tabular-nums">۲۵ مترمربع</div>
+          <div class="text-xs text-slate-600 mt-1">۴ تابلو TCL + ۱ تابلو RGB</div>
+        </div>
+        <div class="rounded-2xl bg-gold-soft border border-amber-300/90 p-4 sm:p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-amber-800">بیشترین تخفیف</span>
+            <span class="inline-flex items-center rounded-full bg-amber-200/90 px-2 py-0.5 text-[10px] font-bold text-amber-950">پیشنهاد ویژه</span>
+          </div>
+          <div class="text-xl sm:text-2xl font-black text-amber-900">پلن یک‌ساله</div>
+          <div class="text-xs text-amber-800/85 mt-1">بیشترین صرفه‌جویی ماهانه</div>
+        </div>
+      </section>
+
+      <!-- پکیج ۱: محیطی -->
+      <div id="section-static" class="section-block space-y-9 fade-in">
+        <section class="avoid-break space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-brand/15 pb-2.5">
+            <div class="flex items-center gap-2.5">
+              <span class="w-1.5 h-7 rounded-full bg-brand"></span>
+              <div>
+                <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">پکیج ۱ — سازه‌های محیطی ایستگاه راه‌آهن تهران</h2>
+                <p class="text-xs text-slate-500 mt-0.5">لیست کامل تابلوهای تبلیغاتی سالن اصلی، ترانزیت، پل‌ها و سکوهای ایستگاه تهران</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center rounded-full bg-brand-light border border-brand-border px-3 py-1 text-xs font-bold text-brand">۱۴ سازه تبلیغاتی</span>
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+            <table class="w-full text-sm text-right border-collapse min-w-[740px]">
+              <thead>
+                <tr class="bg-brand text-white text-xs sm:text-sm">
+                  <th class="py-3.5 px-2.5 font-bold text-center w-12">ردیف</th>
+                  <th class="py-3.5 px-2.5 font-bold text-center w-24">کد تابلو</th>
+                  <th class="py-3.5 px-4 font-bold">محل سازه</th>
+                  <th class="py-3.5 px-2.5 font-bold text-center w-24">ابعاد</th>
+                  <th class="py-3.5 px-2.5 font-bold text-center w-28">متراژ (مترمربع)</th>
+                  <th class="py-3.5 px-4 font-bold text-left w-40">تعرفه اکران ماهانه (ریال)</th>
+                  <th class="no-print py-3.5 px-3 font-bold text-center w-28">مشاهده عکس</th>
+                </tr>
+              </thead>
+              <tbody id="tehran-static-tbody" class="divide-y divide-slate-200/80 bg-white"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="avoid-break space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-brand/15 pb-2.5">
+            <div class="flex items-center gap-2.5">
+              <span class="w-1.5 h-7 rounded-full bg-brand-dark"></span>
+              <div>
+                <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">پکیج ۱ — سازه‌های محیطی ایستگاه راه‌آهن مشهد</h2>
+                <p class="text-xs text-slate-500 mt-0.5">لیست کامل تابلوهای فضای داخلی، سکوی یک و گالری زیرگذر ایستگاه مشهد</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center rounded-full bg-brand-light border border-brand-border px-3 py-1 text-xs font-bold text-brand-dark">۸ سازه تبلیغاتی</span>
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+            <table class="w-full text-sm text-right border-collapse min-w-[740px]">
+              <thead>
+                <tr class="bg-brand-dark text-white text-xs sm:text-sm">
+                  <th class="py-3.5 px-2.5 font-bold text-center w-12">ردیف</th>
+                  <th class="py-3.5 px-2.5 font-bold text-center w-24">کد تابلو</th>
+                  <th class="py-3.5 px-4 font-bold">محل سازه</th>
+                  <th class="py-3.5 px-2.5 font-bold text-center w-24">ابعاد</th>
+                  <th class="py-3.5 px-2.5 font-bold text-center w-28">متراژ (مترمربع)</th>
+                  <th class="py-3.5 px-4 font-bold text-left w-40">تعرفه اکران ماهانه (ریال)</th>
+                  <th class="no-print py-3.5 px-3 font-bold text-center w-28">مشاهده عکس</th>
+                </tr>
+              </thead>
+              <tbody id="mashhad-static-tbody" class="divide-y divide-slate-200/80 bg-white"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- جمع کل و پلن‌های محیطی -->
+        <section class="avoid-break space-y-5">
+          <div class="flex items-center gap-2.5 border-b-2 border-brand/15 pb-2.5">
+            <span class="w-1.5 h-6 rounded-full bg-brand"></span>
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">جمع کل و پلن‌های تخفیف ویژه پکیج محیطی (تهران و مشهد)</h3>
+          </div>
+
+          <div class="rounded-2xl bg-slate-900 text-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 shadow-md">
+            <div class="space-y-1">
+              <div class="text-xs sm:text-sm text-slate-300 font-medium">تعرفه پایه ماهانه پکیج محیطی (بدون تخفیف)</div>
+              <div class="flex items-center gap-2 text-sm text-blue-200">
+                <span>مجموع متراژ کل:</span>
+                <strong class="text-white text-base sm:text-lg tabular-nums">۲۱۸.۰۸ مترمربع</strong>
+              </div>
+            </div>
+            <div class="sm:text-left">
+              <div class="text-2xl sm:text-3xl font-black tracking-tight tabular-nums text-white">
+                ۳۸,۶۳۷,۵۰۰,۰۰۰ <span class="text-sm font-medium text-slate-300 mr-1">ریال</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+            <div class="rounded-2xl bg-white border border-slate-200 p-5 sm:p-6 flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="flex items-center justify-between mb-2.5">
+                  <span class="text-base font-extrabold text-slate-900">پلن قرارداد سه‌ماهه</span>
+                  <span class="inline-flex items-center rounded-full bg-brand-light px-2.5 py-0.5 text-xs font-bold text-brand">ویژه ۷۸۰</span>
+                </div>
+                <p class="text-xs text-slate-500 mb-5">تعرفه ماهانه با اعمال تخفیف ویژه برند هفت هشتاد</p>
+              </div>
+              <div class="pt-4 border-t border-slate-100">
+                <div class="text-xl sm:text-2xl font-black text-brand tabular-nums">۱۹,۳۱۸,۷۵۰,۰۰۰</div>
+                <div class="text-xs font-semibold text-slate-500 mt-1">ریال / ماه</div>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-brand-light/75 border border-brand-border p-5 sm:p-6 flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="flex items-center justify-between mb-2.5">
+                  <span class="text-base font-extrabold text-brand-deep">پلن قرارداد شش‌ماهه</span>
+                  <span class="inline-flex items-center rounded-full bg-brand text-white px-2.5 py-0.5 text-xs font-bold">ویژه ۷۸۰</span>
+                </div>
+                <p class="text-xs text-slate-600 mb-5">تعرفه ماهانه با اعمال تخفیف ویژه برند هفت هشتاد</p>
+              </div>
+              <div class="pt-4 border-t border-brand-border/80">
+                <div class="text-xl sm:text-2xl font-black text-brand-dark tabular-nums">۱۷,۳۸۶,۸۷۵,۰۰۰</div>
+                <div class="text-xs font-semibold text-slate-600 mt-1">ریال / ماه</div>
+              </div>
+            </div>
+
+            <div class="relative rounded-2xl bg-gold-soft border-2 border-amber-400 p-5 sm:p-6 flex flex-col justify-between shadow-md">
+              <div class="absolute -top-3 left-5 inline-flex items-center rounded-full bg-amber-500 text-white px-3 py-0.5 text-xs font-bold shadow-sm">
+                پیشنهادی / بیشترین تخفیف
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-2.5 mt-1">
+                  <span class="text-base font-extrabold text-amber-950">پلن قرارداد یک‌ساله</span>
+                  <span class="inline-flex items-center rounded-full bg-amber-200 px-2.5 py-0.5 text-xs font-bold text-amber-900">ویژه ۷۸۰</span>
+                </div>
+                <p class="text-xs text-amber-900/80 mb-5">مقرون‌به‌صرفه‌ترین گزینه برای اکران بلندمدت محیطی</p>
+              </div>
+              <div class="pt-4 border-t border-amber-300/80">
+                <div class="text-xl sm:text-2xl font-black text-amber-900 tabular-nums">۱۳,۵۲۳,۱۲۵,۰۰۰</div>
+                <div class="text-xs font-bold text-amber-800 mt-1">ریال / ماه</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- پکیج ۲: دیجیتال -->
+      <div id="section-digital" class="section-block print-break-before space-y-6 fade-in">
+        <section class="avoid-break space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-brand/15 pb-2.5">
+            <div class="flex items-center gap-2.5">
+              <span class="w-1.5 h-7 rounded-full bg-brand"></span>
+              <div>
+                <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">پکیج ۲ — سازه‌های دیجیتال ایستگاه راه‌آهن تهران (TCL و RGB)</h2>
+                <p class="text-xs text-slate-500 mt-0.5">۴ سازه TCL دیجیتال و ۱ سازه RGB سالن اصلی با پخش روزانه ۳,۶۰۰ ثانیه</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center rounded-full bg-brand-light border border-brand-border px-3 py-1 text-xs font-bold text-brand">۵ سازه فعال</span>
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+            <table class="w-full text-sm text-right border-collapse min-w-[740px]">
+              <thead>
+                <tr class="brand-gradient text-white text-xs sm:text-sm">
+                  <th class="py-3.5 px-3 font-bold text-center w-12">ردیف</th>
+                  <th class="py-3.5 px-3 font-bold">عنوان</th>
+                  <th class="py-3.5 px-4 font-bold">کد تابلو / محل نصب</th>
+                  <th class="py-3.5 px-3 font-bold text-center w-24">ابعاد (متر)</th>
+                  <th class="py-3.5 px-3 font-bold text-center w-24">متراژ (مترمربع)</th>
+                  <th class="py-3.5 px-3 font-bold text-center w-32">میزان پخش در ۲۴ ساعت (ثانیه)</th>
+                  <th class="py-3.5 px-4 font-bold text-left w-44">قیمت تعرفه قبل از تخفیف ماهانه (ریال)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200/80 bg-white">
+                <tr class="hover:bg-brand-light/70 transition-colors">
+                  <td class="py-3.5 px-3 text-center text-slate-500 font-medium tabular-nums">۱</td>
+                  <td class="py-3.5 px-3 text-slate-700 font-medium">سالن مرکزی فضای داخلی</td>
+                  <td class="py-3.5 px-4 font-bold text-slate-900">TCL دیجیتال – سالن اصلی</td>
+                  <td class="py-3.5 px-3 text-center text-slate-600 tabular-nums whitespace-nowrap">۲.۵ × ۱</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-800 tabular-nums">۲.۵</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-700 tabular-nums">۳,۶۰۰</td>
+                  <td class="py-3.5 px-4 text-left font-bold text-brand tabular-nums">۱,۷۵۰,۰۰۰,۰۰۰</td>
+                </tr>
+                <tr class="bg-slate-50/70 hover:bg-brand-light/70 transition-colors">
+                  <td class="py-3.5 px-3 text-center text-slate-500 font-medium tabular-nums">۲</td>
+                  <td class="py-3.5 px-3 text-slate-700 font-medium">سالن مرکزی فضای داخلی</td>
+                  <td class="py-3.5 px-4 font-bold text-slate-900">TCL دیجیتال – سالن اصلی</td>
+                  <td class="py-3.5 px-3 text-center text-slate-600 tabular-nums whitespace-nowrap">۲.۵ × ۱</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-800 tabular-nums">۲.۵</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-700 tabular-nums">۳,۶۰۰</td>
+                  <td class="py-3.5 px-4 text-left font-bold text-brand tabular-nums">۱,۷۵۰,۰۰۰,۰۰۰</td>
+                </tr>
+                <tr class="hover:bg-brand-light/70 transition-colors">
+                  <td class="py-3.5 px-3 text-center text-slate-500 font-medium tabular-nums">۳</td>
+                  <td class="py-3.5 px-3 text-slate-700 font-medium">سالن مرکزی فضای داخلی</td>
+                  <td class="py-3.5 px-4 font-bold text-slate-900">TCL دیجیتال – سالن میانی</td>
+                  <td class="py-3.5 px-3 text-center text-slate-600 tabular-nums whitespace-nowrap">۲.۵ × ۱</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-800 tabular-nums">۲.۵</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-700 tabular-nums">۳,۶۰۰</td>
+                  <td class="py-3.5 px-4 text-left font-bold text-brand tabular-nums">۱,۷۵۰,۰۰۰,۰۰۰</td>
+                </tr>
+                <tr class="bg-slate-50/70 hover:bg-brand-light/70 transition-colors">
+                  <td class="py-3.5 px-3 text-center text-slate-500 font-medium tabular-nums">۴</td>
+                  <td class="py-3.5 px-3 text-slate-700 font-medium">سالن مرکزی فضای داخلی</td>
+                  <td class="py-3.5 px-4 font-bold text-slate-900">TCL دیجیتال – سالن نور</td>
+                  <td class="py-3.5 px-3 text-center text-slate-600 tabular-nums whitespace-nowrap">۲.۵ × ۱</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-800 tabular-nums">۲.۵</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-700 tabular-nums">۳,۶۰۰</td>
+                  <td class="py-3.5 px-4 text-left font-bold text-brand tabular-nums">۱,۷۵۰,۰۰۰,۰۰۰</td>
+                </tr>
+                <tr class="hover:bg-brand-light/70 transition-colors">
+                  <td class="py-3.5 px-3 text-center text-slate-500 font-medium tabular-nums">۵</td>
+                  <td class="py-3.5 px-3 text-slate-700 font-medium">سالن مرکزی فضای داخلی</td>
+                  <td class="py-3.5 px-4 font-bold text-slate-900">RGB سالن اصلی</td>
+                  <td class="py-3.5 px-3 text-center text-slate-600 tabular-nums whitespace-nowrap">۲.۵ × ۶</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-800 tabular-nums">۱۵</td>
+                  <td class="py-3.5 px-3 text-center font-semibold text-slate-700 tabular-nums">۳,۶۰۰</td>
+                  <td class="py-3.5 px-4 text-left font-bold text-brand tabular-nums">۱,۷۵۰,۰۰۰,۰۰۰</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- جمع کل و پلن‌های دیجیتال -->
+        <section class="avoid-break space-y-5">
+          <div class="flex items-center gap-2.5 border-b-2 border-brand/15 pb-2.5">
+            <span class="w-1.5 h-6 rounded-full bg-brand"></span>
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">جمع کل و پلن‌های تخفیف ویژه پکیج دیجیتال (TCL و RGB)</h3>
+          </div>
+
+          <div class="rounded-2xl bg-slate-900 text-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 shadow-md">
+            <div class="space-y-1">
+              <div class="text-sm sm:text-base font-bold text-white">تعرفه پایه ماهانه پکیج دیجیتال (بدون تخفیف)</div>
+              <div class="text-xs sm:text-sm text-slate-300">مجموع متراژ کل: <strong class="text-white tabular-nums">۲۵ مترمربع</strong> (۵ سازه دیجیتال)</div>
+            </div>
+            <div class="sm:text-left">
+              <div class="text-2xl sm:text-3xl font-black tracking-tight tabular-nums text-white">
+                ۸,۷۵۰,۰۰۰,۰۰۰ <span class="text-sm font-medium text-slate-300 mr-1">ریال</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 pt-1">
+            <div class="rounded-2xl bg-white border border-slate-200 p-5 sm:p-6 flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="flex items-center justify-between mb-2.5">
+                  <span class="text-base font-extrabold text-slate-900">پلن قرارداد سه‌ماهه</span>
+                  <span class="inline-flex items-center rounded-full bg-brand-light px-2.5 py-0.5 text-xs font-bold text-brand">تخفیف ویژه</span>
+                </div>
+                <p class="text-xs text-slate-500 mb-5">تعرفه ماهانه با اعمال تخفیف ویژه برند هفت هشتاد</p>
+              </div>
+              <div class="pt-4 border-t border-slate-100">
+                <div class="text-xl sm:text-2xl font-black text-brand tabular-nums">۵,۲۵۰,۰۰۰,۰۰۰</div>
+                <div class="text-xs font-semibold text-slate-500 mt-1">ریال (ماهانه)</div>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-brand-light/75 border border-brand-border p-5 sm:p-6 flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="flex items-center justify-between mb-2.5">
+                  <span class="text-base font-extrabold text-brand-dark">پلن قرارداد شش‌ماهه</span>
+                  <span class="inline-flex items-center rounded-full bg-brand text-white px-2.5 py-0.5 text-xs font-bold">تخفیف ویژه</span>
+                </div>
+                <p class="text-xs text-slate-600 mb-5">تعرفه ماهانه با اعمال تخفیف ویژه برند هفت هشتاد</p>
+              </div>
+              <div class="pt-4 border-t border-brand-border">
+                <div class="text-xl sm:text-2xl font-black text-brand-dark tabular-nums">۴,۳۷۵,۰۰۰,۰۰۰</div>
+                <div class="text-xs font-semibold text-slate-600 mt-1">ریال (ماهانه)</div>
+              </div>
+            </div>
+
+            <div class="relative rounded-2xl bg-gold-soft border-2 border-amber-400 p-5 sm:p-6 flex flex-col justify-between shadow-md">
+              <div class="absolute -top-3 left-5 inline-flex items-center rounded-full bg-gradient-to-l from-brand-dark to-brand text-white px-3 py-0.5 text-xs font-bold shadow-sm border border-amber-300">
+                پیشنهادی / بهترین تخفیف
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-2.5 mt-1">
+                  <span class="text-base font-extrabold text-brand-dark">پلن قرارداد یک‌ساله</span>
+                  <span class="inline-flex items-center rounded-full bg-amber-200 px-2.5 py-0.5 text-xs font-bold text-amber-900">ویژه ۷۸۰</span>
+                </div>
+                <p class="text-xs text-amber-900/80 mb-5">مقرون‌به‌صرفه‌ترین گزینه برای اکران بلندمدت دیجیتال</p>
+              </div>
+              <div class="pt-4 border-t border-amber-300/80">
+                <div class="text-xl sm:text-2xl font-black text-amber-900 tabular-nums">۳,۰۶۲,۵۰۰,۰۰۰</div>
+                <div class="text-xs font-bold text-amber-800 mt-1">ریال (ماهانه)</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- گالری تصاویر -->
+      <div id="section-gallery" class="section-block space-y-5 fade-in">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-brand/15 pb-3">
+          <div class="flex items-center gap-2.5">
+            <span class="w-1.5 h-7 rounded-full bg-brand"></span>
+            <div>
+              <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">گالری تصاویر واقعی سازه‌های تبلیغاتی (تهران و مشهد)</h2>
+              <p class="text-xs text-slate-500 mt-0.5">فایل‌ها را کنار HTML قرار دهید یا از دکمه «بارگذاری عکس‌های پوشه» استفاده کنید</p>
+            </div>
+          </div>
+
+          <div class="no-print flex flex-wrap items-center gap-1.5 bg-slate-100 p-1 rounded-xl">
+            <button type="button" data-gallery-filter="all" class="gallery-filter-btn rounded-lg px-3 py-1.5 text-xs font-bold bg-white text-brand shadow-sm cursor-pointer transition">همه (۱۶)</button>
+            <button type="button" data-gallery-filter="tehran" class="gallery-filter-btn rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 hover:text-brand cursor-pointer transition">ایستگاه تهران (۹ عکس)</button>
+            <button type="button" data-gallery-filter="mashhad" class="gallery-filter-btn rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 hover:text-brand cursor-pointer transition">ایستگاه مشهد (۷ عکس)</button>
+          </div>
+        </div>
+
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+      </div>
+
+      <!-- فوتر -->
+      <footer class="avoid-break pt-4 border-t border-slate-200 space-y-4">
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/90 p-4 sm:p-5">
+          <h3 class="text-sm font-extrabold text-slate-800 mb-2.5">توضیحات مهم قرارداد</h3>
+          <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 list-disc list-inside pr-1">
+            <li>هزینه‌های چاپ و نصب جداگانه محاسبه خواهد شد.</li>
+            <li>۱۰ درصد مالیات بر ارزش افزوده به قراردادهای رسمی اضافه خواهد شد.</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 px-1 text-xs sm:text-sm text-slate-500">
+          <p>ویژه اکران برند <strong class="text-brand-dark font-bold">هفت هشتاد (*780#)</strong></p>
+          <p class="text-slate-400">راه‌آهن تهران و مشهد</p>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- مودال لایت‌باکس -->
+  <div id="lightbox-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-3 sm:p-6" role="dialog" aria-modal="true">
+    <div class="relative w-full max-w-4xl bg-white rounded-3xl overflow-hidden shadow-2xl fade-in">
+      <div class="flex items-center justify-between gap-3 px-5 py-3.5 bg-brand-deep text-white">
+        <div class="min-w-0">
+          <h4 id="lightbox-title" class="text-sm sm:text-base font-extrabold truncate">عنوان سازه</h4>
+          <p id="lightbox-subtitle" class="text-xs text-blue-100 truncate mt-0.5">مشخصات سازه</p>
+        </div>
+        <button type="button" id="lightbox-close" class="shrink-0 w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 flex items-center justify-center text-white transition cursor-pointer" aria-label="بستن پنجره">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="bg-slate-900 flex items-center justify-center min-h-[280px] sm:min-h-[420px] max-h-[72vh] overflow-hidden relative p-3">
+        <img id="lightbox-img" src="" alt="" class="max-h-[68vh] w-auto max-w-full rounded-xl object-contain" />
+        <div id="lightbox-fallback" class="hidden flex-col items-center justify-center text-center p-8 text-slate-300 space-y-3">
+          <div class="text-sm font-bold text-white">فایل تصویر هنوز پیدا نشده است</div>
+          <div class="text-xs text-slate-300">
+            فایل <span id="lightbox-filename" dir="ltr" class="inline-block rounded-md bg-white/15 px-2 py-0.5 font-mono text-amber-300"></span> را کنار HTML قرار دهید یا با «بارگذاری عکس‌های پوشه» انتخاب کنید.
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 px-5 py-3 bg-slate-50 border-t border-slate-200 text-xs text-slate-600">
+        <span id="lightbox-station" class="font-bold text-brand">ایستگاه</span>
+        <span id="lightbox-file-label" dir="ltr" class="font-mono text-slate-500"></span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tehranStaticItems = [
+      { row: '۱', code: 'CH1', location: 'جنب تابلو اطلاعات قطارهای ورودی و خروجی', dim: '۵.۵ × ۴.۷', area: '۲۵.۸۵', price: '۳,۵۰۰,۰۰۰,۰۰۰', img: 'ch1 & ch2.jpeg' },
+      { row: '۲', code: 'CH2', location: 'جنب تابلو اطلاعات قطارهای ورودی و خروجی', dim: '۵.۵ × ۴.۷', area: '۲۵.۸۵', price: '۳,۴۰۰,۰۰۰,۰۰۰', img: 'ch1 & ch2.jpeg' },
+      { row: '۳', code: 'CH4', location: 'پیشانی طبقه مثبت یک غربی در سالن اصلی (جنب تابلو LED کوچک)', dim: '۵ × ۲.۷', area: '۱۳.۵', price: '۱,۸۰۰,۰۰۰,۰۰۰', img: 'CH4.jpeg' },
+      { row: '۴', code: 'CH5', location: 'سردرب سالن VIP مابین دو درب دیوار غربی سالن', dim: '۳.۱۵ × ۱.۵', area: '۴.۷۳', price: '۶۵۰,۰۰۰,۰۰۰', img: 'CH5.jpeg' },
+      { row: '۵', code: 'TH2', location: 'سالن ترانزیت (فضای بین سکو ۱ و ۲)', dim: '۴.۵ × ۱.۲', area: '۵.۴', price: '۷۰۰,۰۰۰,۰۰۰', img: 'TH2.jpeg' },
+      { row: '۶', code: 'TCG1', location: 'تابلو پشت گیت کنترل بلیط روی دیوار ضلع جنوبی (سمت گیت‌های ۶، ۷ و ۸)', dim: '۲ × ۲.۵', area: '۵', price: '۷۰۰,۰۰۰,۰۰۰', img: 'TCG1 & TCG2.jpeg' },
+      { row: '۷', code: 'TCG2', location: 'تابلو پشت گیت کنترل بلیط روی دیوار ضلع جنوبی (سمت گیت‌های ۶، ۷ و ۸)', dim: '۲ × ۲.۵', area: '۵', price: '۷۰۰,۰۰۰,۰۰۰', img: 'TCG1 & TCG2.jpeg' },
+      { row: '۸', code: 'CH8', location: 'دیواره پاگرد راه‌پله شرقی رو به سالن', dim: '۳ × ۱', area: '۳', price: '۳۵۰,۰۰۰,۰۰۰', img: 'CH8.jpeg' },
+      { row: '۹', code: 'ENB1', location: 'پل ورود، آسانسور ۴', dim: '۳ × ۳', area: '۹', price: '۱,۲۵۰,۰۰۰,۰۰۰', img: 'ENB1.jpeg' },
+      { row: '۱۰', code: 'EXB3', location: 'پل خروج بین سکوی ۲ و ۳ (روی خطوط ۲ و ۳)', dim: '۸ × ۳', area: '۲۴', price: '۳,۰۰۰,۰۰۰,۰۰۰', img: 'EXB3.jpeg' },
+      { row: '۱۱', code: 'TP2', location: 'سکو ۲ تا ۵', dim: '۲ × ۱.۸', area: '۳.۶', price: '۵۰۰,۰۰۰,۰۰۰', img: 'TP2 & TP3 & TP4 & TP5.jpeg' },
+      { row: '۱۲', code: 'TP3', location: 'سکو ۲ تا ۵', dim: '۲ × ۱.۸', area: '۳.۶', price: '۵۰۰,۰۰۰,۰۰۰', img: 'TP2 & TP3 & TP4 & TP5.jpeg' },
+      { row: '۱۳', code: 'TP4', location: 'سکو ۲ تا ۵', dim: '۲ × ۱.۸', area: '۳.۶', price: '۵۰۰,۰۰۰,۰۰۰', img: 'TP2 & TP3 & TP4 & TP5.jpeg' },
+      { row: '۱۴', code: 'TP5', location: 'سکو ۲ تا ۵', dim: '۲ × ۱.۸', area: '۳.۶', price: '۵۰۰,۰۰۰,۰۰۰', img: 'TP2 & TP3 & TP4 & TP5.jpeg' },
+    ];
+
+    const mashhadStaticItems = [
+      { row: '۱۵', code: 'A2', location: 'الف) فضای داخلی ضلع شمالی جنب دفتر VIP', dim: '۲ × ۴', area: '۸', price: '۲,۰۰۰,۰۰۰,۰۰۰', img: 'A2 & A4.jpeg' },
+      { row: '۱۶', code: 'A4', location: 'الف) فضای داخلی ضلع شمالی جنب دفتر VIP', dim: '۲ × ۴.۳', area: '۸.۶', price: '۲,۱۵۰,۰۰۰,۰۰۰', img: 'A2 & A4.jpeg' },
+      { row: '۱۷', code: 'C1', location: 'الف) فضای داخلی ضلع شمالی بالای ساعت وسط سالن', dim: '۲ × ۴', area: '۸', price: '۲,۰۰۰,۰۰۰,۰۰۰', img: 'C1.jpeg' },
+      { row: '۱۸', code: 'D3', location: 'الف) فضای داخلی ضلع شمالی بالای CIP سمت راست', dim: '۲ × ۴.۵', area: '۹', price: '۲,۲۵۰,۰۰۰,۰۰۰', img: 'D3.jpeg' },
+      { row: '۱۹', code: '112', location: 'ب) فضای مشرف به سکوی یک (دیوار فوقانی سکوی یک)', dim: '۲.۵ × ۶', area: '۱۵', price: '۳,۷۵۰,۰۰۰,۰۰۰', img: 'I12.jpeg' },
+      { row: '۲۰', code: '115', location: 'ب) فضای مشرف به سکوی یک (دیوار فوقانی سکوی یک)', dim: '۲.۵ × ۶', area: '۱۵', price: '۳,۷۵۰,۰۰۰,۰۰۰', img: 'I15.jpeg' },
+      { row: '۲۱', code: 'M1', location: 'الف) فضای داخلی ضلع جنوبی بالای درب خروجی', dim: '۲ × ۶', area: '۱۲', price: '۳,۰۰۰,۰۰۰,۰۰۰', img: 'M1.jpeg' },
+      { row: '۲۲', code: 'L1', location: 'ج) گالری زیرگذر ۲ (گالری واقع در زیرگذر)', dim: '۱.۵ × ۴.۵', area: '۶.۷۵', price: '۱,۶۸۷,۵۰۰,۰۰۰', img: 'L1.jpeg' },
+    ];
+
+    const galleryItems = [
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'CH1 & CH2', title: 'جنب تابلو اطلاعات قطارهای ورودی و خروجی', file: 'ch1 & ch2.jpeg' },
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'CH4', title: 'پیشانی طبقه مثبت یک غربی در سالن اصلی', file: 'CH4.jpeg' },
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'CH5', title: 'سردرب سالن VIP دیوار غربی سالن', file: 'CH5.jpeg' },
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'CH8', title: 'دیواره پاگرد راه‌پله شرقی رو به سالن', file: 'CH8.jpeg' },
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'ENB1', title: 'پل ورود، آسانسور ۴', file: 'ENB1.jpeg' },
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'EXB3', title: 'پل خروج بین سکوی ۲ و ۳ (روی خطوط ۲ و ۳)', file: 'EXB3.jpeg' },
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'TCG1 & TCG2', title: 'پشت گیت کنترل بلیط ضلع جنوبی', file: 'TCG1 & TCG2.jpeg' },
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'TH2', title: 'سالن ترانزیت (بین سکو ۱ و ۲)', file: 'TH2.jpeg' },
+      { station: 'tehran', stationLabel: 'ایستگاه تهران', code: 'TP2 - TP5', title: 'تابلوهای سکو ۲ تا ۵', file: 'TP2 & TP3 & TP4 & TP5.jpeg' },
+      { station: 'mashhad', stationLabel: 'ایستگاه مشهد', code: 'A2 & A4', title: 'فضای داخلی ضلع شمالی جنب دفتر VIP', file: 'A2 & A4.jpeg' },
+      { station: 'mashhad', stationLabel: 'ایستگاه مشهد', code: 'C1', title: 'فضای داخلی ضلع شمالی بالای ساعت وسط سالن', file: 'C1.jpeg' },
+      { station: 'mashhad', stationLabel: 'ایستگاه مشهد', code: 'D3', title: 'فضای داخلی ضلع شمالی بالای CIP سمت راست', file: 'D3.jpeg' },
+      { station: 'mashhad', stationLabel: 'ایستگاه مشهد', code: '112', title: 'فضای مشرف به سکوی یک (دیوار فوقانی)', file: 'I12.jpeg' },
+      { station: 'mashhad', stationLabel: 'ایستگاه مشهد', code: '115', title: 'فضای مشرف به سکوی یک (دیوار فوقانی)', file: 'I15.jpeg' },
+      { station: 'mashhad', stationLabel: 'ایستگاه مشهد', code: 'L1', title: 'گالری زیرگذر ۲', file: 'L1.jpeg' },
+      { station: 'mashhad', stationLabel: 'ایستگاه مشهد', code: 'M1', title: 'فضای داخلی ضلع جنوبی بالای درب خروجی', file: 'M1.jpeg' },
+    ];
+
+    const uploadedMap = new Map();
+    let activeGalleryFilter = 'all';
+
+    function resolveImageSrc(fileName) {
+      const normalized = fileName.toLowerCase();
+      if (uploadedMap.has(normalized)) {
+        return uploadedMap.get(normalized);
+      }
+      return encodeURI(fileName);
+    }
+
+    function escapeAttr(val) {
+      return String(val)
+        .replace(/&/g, '&amp;')
+        .replace(/'/g, '&#39;')
+        .replace(/"/g, '&quot;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function renderStaticTable(tbodyId, items, stationLabel) {
+      const tbody = document.getElementById(tbodyId);
+      tbody.innerHTML = items.map((item, idx) => `
+        <tr class="${idx % 2 === 1 ? 'bg-slate-50/60' : 'bg-white'} hover:bg-brand-light/70 transition-colors">
+          <td class="py-3 px-2.5 text-center text-slate-500 font-medium tabular-nums">${item.row}</td>
+          <td class="py-3 px-2.5 text-center">
+            <span class="inline-block rounded-lg bg-slate-100 px-2 py-0.5 text-xs font-bold text-slate-800" dir="ltr">${item.code}</span>
+          </td>
+          <td class="py-3 px-4 text-slate-800 font-medium">${item.location}</td>
+          <td class="py-3 px-2.5 text-center text-slate-600 tabular-nums whitespace-nowrap">${item.dim}</td>
+          <td class="py-3 px-2.5 text-center font-semibold text-slate-800 tabular-nums">${item.area}</td>
+          <td class="py-3 px-4 text-left font-bold text-brand tabular-nums">${item.price}</td>
+          <td class="no-print py-3 px-3 text-center">
+            <button
+              type="button"
+              onclick="openLightbox('${escapeAttr(item.code)}', '${escapeAttr(item.location)}', '${escapeAttr(stationLabel)}', '${escapeAttr(item.img)}')"
+              class="inline-flex items-center gap-1 rounded-lg bg-brand-light hover:bg-brand text-brand hover:text-white border border-brand-border px-2.5 py-1 text-xs font-bold transition cursor-pointer"
+            >
+              <span>عکس</span>
+            </button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function renderGallery(filter = activeGalleryFilter) {
+      activeGalleryFilter = filter;
+      const grid = document.getElementById('gallery-grid');
+      const filtered = filter === 'all' ? galleryItems : galleryItems.filter(i => i.station === filter);
+
+      grid.innerHTML = filtered.map(item => {
+        const src = resolveImageSrc(item.file);
+        return `
+          <article class="avoid-break group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-md hover:border-brand/40 transition-all flex flex-col">
+            <div
+              onclick="openLightbox('${escapeAttr(item.code)}', '${escapeAttr(item.title)}', '${escapeAttr(item.stationLabel)}', '${escapeAttr(item.file)}')"
+              class="relative aspect-[16/10] bg-gradient-to-br from-brand-light via-slate-100 to-slate-200 overflow-hidden cursor-pointer flex items-center justify-center"
+            >
+              <img
+                src="${src}"
+                alt="${escapeAttr(item.code)} - ${escapeAttr(item.title)}"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-[#003E80]/95 to-[#0052A5]/90 text-white">
+                <div dir="ltr" class="text-sm font-black tracking-wide">${item.code}</div>
+                <div dir="ltr" class="mt-1 rounded-md bg-white/15 px-2.5 py-0.5 text-[11px] font-mono text-amber-200 max-w-full truncate">
+                  ${item.file}
+                </div>
+              </div>
+              <span class="absolute top-3 right-3 rounded-full ${item.station === 'tehran' ? 'bg-brand' : 'bg-brand-deep'} text-white text-[11px] font-bold px-2.5 py-0.5 shadow-sm">
+                ${item.stationLabel}
+              </span>
+            </div>
+
+            <div class="p-4 flex flex-col flex-1 justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span dir="ltr" class="text-sm font-extrabold text-brand-dark">${item.code}</span>
+                  <span dir="ltr" class="text-[10px] font-mono text-slate-400 truncate max-w-[140px]">${item.file}</span>
+                </div>
+                <p class="text-xs text-slate-600 leading-relaxed">${item.title}</p>
+              </div>
+              <button
+                type="button"
+                onclick="openLightbox('${escapeAttr(item.code)}', '${escapeAttr(item.title)}', '${escapeAttr(item.stationLabel)}', '${escapeAttr(item.file)}')"
+                class="no-print w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-slate-100 hover:bg-brand text-slate-700 hover:text-white py-2 text-xs font-bold transition cursor-pointer"
+              >
+                <span>بزرگنمایی تصویر</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('local-images-input').addEventListener('change', (event) => {
+      const files = Array.from(event.target.files || []);
+      for (const file of files) {
+        uploadedMap.set(file.name.toLowerCase(), URL.createObjectURL(file));
+      }
+      renderGallery(activeGalleryFilter);
+    });
+
+    const modal = document.getElementById('lightbox-modal');
+    const lbImg = document.getElementById('lightbox-img');
+    const lbFallback = document.getElementById('lightbox-fallback');
+
+    function openLightbox(code, subtitle, station, file) {
+      document.getElementById('lightbox-title').textContent = `کد سازه: ${code}`;
+      document.getElementById('lightbox-subtitle').textContent = subtitle;
+      document.getElementById('lightbox-station').textContent = station;
+      document.getElementById('lightbox-file-label').textContent = file;
+      document.getElementById('lightbox-filename').textContent = file;
+
+      lbImg.classList.remove('hidden');
+      lbFallback.classList.add('hidden');
+      lbImg.onerror = () => {
+        lbImg.classList.add('hidden');
+        lbFallback.classList.remove('hidden');
+        lbFallback.classList.add('flex');
+      };
+      lbImg.src = resolveImageSrc(file);
+      lbImg.alt = `${code} - ${subtitle}`;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeLightbox(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeLightbox();
+    });
+
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const secStatic = document.getElementById('section-static');
+    const secDigital = document.getElementById('section-digital');
+    const secGallery = document.getElementById('section-gallery');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        tabBtns.forEach(b => {
+          b.classList.remove('bg-brand', 'text-white', 'shadow-sm', 'font-bold');
+          b.classList.add('bg-slate-100', 'text-slate-700', 'font-semibold');
+        });
+        btn.classList.add('bg-brand', 'text-white', 'shadow-sm', 'font-bold');
+        btn.classList.remove('bg-slate-100', 'text-slate-700', 'font-semibold');
+
+        secStatic.classList.toggle('hidden', target !== 'all' && target !== 'static');
+        secDigital.classList.toggle('hidden', target !== 'all' && target !== 'digital');
+        secGallery.classList.toggle('hidden', target !== 'all' && target !== 'gallery');
+      });
+    });
+
+    const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-white', 'text-brand', 'shadow-sm', 'font-bold');
+          b.classList.add('text-slate-600', 'font-semibold');
+        });
+        btn.classList.add('bg-white', 'text-brand', 'shadow-sm', 'font-bold');
+        btn.classList.remove('text-slate-600', 'font-semibold');
+        renderGallery(btn.dataset.galleryFilter);
+      });
+    });
+
+    renderStaticTable('tehran-static-tbody', tehranStaticItems, 'ایستگاه تهران');
+    renderStaticTable('mashhad-static-tbody', mashhadStaticItems, 'ایستگاه مشهد');
+    renderGallery('all');
+  </script>
+</body>
+</html>
